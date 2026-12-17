@@ -1,0 +1,4 @@
+interface:
+  display_name: "Directory Shortlist"
+  short_description: "Match a project to free submission routes offline"
+  default_prompt: "Use $directory-submission to shortlist relevant free directories and flag submission restrictions. Prepare drafts only."

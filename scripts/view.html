@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Free Backlink Sites for Startups · BacklinkTool</title>
+<style>
+:root{--ink:#14332d;--dim:#48605a;--green:#086049;--paper:#f7f8f3;--line:#d7dfd6;--soft:#e3eee2;--gold:#ffda73}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+.wrap{max-width:1440px;margin:auto;padding:0 clamp(16px,4vw,64px)}
+header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:4}
+header .wrap,.bar,.actions,.brand,.toolbar,.title,.pill{display:flex;align-items:center;gap:12px}
+header .wrap,.bar,.toolbar{justify-content:space-between}header .wrap{min-height:70px}
+.brand{font-weight:700;letter-spacing:-.4px;font-size:17px}.brand svg{width:35px;height:35px}.muted,small{color:var(--dim)}.muted{font-weight:400}
+button,input,select{font:inherit;color:inherit;accent-color:var(--green)}button,select{cursor:pointer}
+button,input[type=search],select{border:1px solid #bfcfc1;border-radius:8px;padding:9px 14px;background:white;font-size:14px}
+button:hover{border-color:var(--green);background:#eff5ed}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #e79439;outline-offset:2px}a{color:var(--green);text-underline-offset:4px}
+.primary,.primary:hover{background:var(--ink);color:white;border-color:var(--ink);font-weight:600}
+.hero{display:grid;grid-template-columns:1fr auto;align-items:end;gap:18px;padding:36px 0 24px}
+h1{font-size:clamp(32px,4.1vw,62px);line-height:1.1;margin:12px 0 14px;letter-spacing:-.055em;font-weight:650}
+h1:lang(en){font-family:Georgia,serif;max-width:830px;font-weight:500;text-wrap:balance}
+p{margin:0} .hero p{color:var(--dim);max-width:700px;font-size:16px}.eyebrow{color:var(--green);letter-spacing:.14em;text-transform:uppercase;font:600 12px ui-monospace,monospace}
+.stats{display:flex;gap:28px;align-items:flex-end}.stats div{min-width:75px}.stats b{font:500 37px/1.1 Georgia,serif;display:block;font-variant-numeric:tabular-nums}.stats small{display:block;font-size:13px;margin-top:5px}
+.match{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 20px;border-radius:10px;background:var(--ink);color:white}
+.match strong{font-size:16px}.match small{font-size:14px;color:#d5e9df;margin-inline-start:12px}
+.match a{background:var(--gold);color:var(--ink);font-size:14px;font-weight:650;white-space:nowrap;padding:8px 14px;border-radius:7px;text-decoration:none}
+.match a:hover{background:#ffe89e}.match a:focus-visible{outline-color:white}
+details{border-bottom:1px solid var(--line);padding:13px 0;color:var(--dim);font-size:14px}summary{cursor:pointer;color:var(--green);font-weight:600}details p{padding:10px 0 4px;max-width:92ch}
+main{display:grid;grid-template-columns:222px 1fr;gap:36px;padding:28px 0 20px;align-items:start}
+aside{position:sticky;top:90px}aside h2{font-size:12px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase;margin:0 0 10px}
+#categories{display:grid;gap:3px}#categories button{background:transparent;border:1px solid transparent;border-radius:7px;display:flex;justify-content:space-between;text-align:left;gap:8px;padding:9px 10px}
+#categories button:hover{border-color:var(--line)}#categories button[aria-pressed=true]{background:var(--ink);color:white;font-weight:600}
+#categories span{font-variant-numeric:tabular-nums;opacity:.8}
+#categories button[aria-pressed=true] span{color:var(--gold)}
+.refine{border-top:1px solid var(--line);padding-top:20px;margin-top:20px}
+label{display:flex;align-items:center;font-size:14px;gap:7px;margin:13px 0;cursor:pointer}
+input[type=checkbox]{height:17px;width:17px;flex-shrink:0;cursor:pointer}select{width:100%;margin-top:5px}
+.toolbar{gap:10px}input[type=search]{width:100%;padding:12px 16px;font-size:16px}
+#clear{white-space:nowrap;background:none;border:0;text-decoration:underline;text-underline-offset:4px}
+#status{font-size:13px;min-height:41px;color:var(--dim);padding:11px 0 8px}
+article{display:grid;grid-template-columns:30px minmax(175px,1fr) minmax(220px,1.9fr) 100px;gap:16px;background:#fff;border:1px solid var(--line);margin-bottom:10px;border-radius:10px;padding:19px 18px;align-items:start;font-size:14px;overflow-wrap:anywhere}
+article[data-selected=true]{background:#f2fbef;border-color:var(--green)}
+article label{margin:2px 0}.title{font-weight:650;font-size:17px;line-height:1.35;display:block;text-decoration:none}.title:hover{text-decoration:underline}
+article small{display:block;margin-top:5px;font-size:12px}article p{line-height:1.55}
+.quote{font:italic 14px Georgia,serif;color:var(--green);margin-top:7px;line-height:1.4}
+.reviewed{border-left:1px solid var(--line);padding-left:14px;font-size:13px;font-variant-numeric:tabular-nums;color:var(--dim)}
+.reviewed small{margin:0 0 2px;font-weight:600}
+.tag{display:inline-block;font-size:12px;color:var(--green);background:var(--soft);border-radius:5px;padding:2px 7px;margin:8px 5px 0 0}
+.check{background:#fff1cf;color:#794b00}.empty{padding:50px 10px;text-align:center;color:var(--dim)}
+footer{padding:20px 0 36px;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:1050px){.hero{grid-template-columns:1fr}.stats b{font-size:30px}main{grid-template-columns:188px 1fr;gap:18px}article{grid-template-columns:24px 1fr 1.4fr}.reviewed{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;border:none;padding:0}.reviewed small{margin:0}}
+@media(max-width:780px){main{display:block;padding-top:18px}aside{position:static;margin-bottom:8px}aside h2,.brand .muted{display:none}#categories{display:flex;overflow:auto;padding-bottom:5px}#categories button{white-space:nowrap;border-color:var(--line);background:white}.refine{border:none;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:0;margin:9px 0}.refine label{margin:3px 0;font-size:13px}.refine select{width:auto;margin:0;padding:6px 9px}.hero{padding:28px 0 20px}.hero p{font-size:14px}.stats{gap:20px}.stats div{min-width:0}article{grid-template-columns:22px 1fr;gap:10px;padding:15px 12px}article div{grid-column:2}.actions{gap:6px}.actions button{padding:7px 9px;font-size:12px}.brand{font-size:14px;gap:5px}.brand svg{width:26px}header .wrap{min-height:58px}.stats small{font-size:12px}h1{margin:6px 0 10px}}
+footer nav{display:flex;gap:6px 20px;flex-wrap:wrap;margin-bottom:9px;font-size:14px;font-weight:600}
+@media(max-width:1050px){.match small{display:block;margin:2px 0 0}}
+@media(max-width:780px){.match{gap:10px;padding:12px}.match strong{font-size:14px}.match small{font-size:12px}.match a{padding:7px 10px;font-size:13px}}
+@media(max-width:460px){.match:lang(en){align-items:start;flex-direction:column}.stats{gap:16px}}
+@media(max-width:370px){.match{align-items:start;flex-direction:column}.actions button{padding:6px}.brand svg{display:none}.brand{font-size:13px}.stats{gap:11px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#14332d"/><path d="M8 12h10M8 18h7M8 24h7" stroke="#fff" stroke-width="2.6"/><path d="m18 22 4 4 7-12" fill="none" stroke="#ffda73" stroke-width="3"/></svg>BacklinkTool <span class="muted"> / Free Backlink Sites</span></div><div class="actions"><button id="lang" type="button">English</button><button class="primary" id="save" type="button"></button></div></div></header>
+<div class="wrap">
+<section class="hero"><div><span class="eyebrow" id="date"></span><h1 id="headline"></h1><p id="intro"></p></div><div class="stats" id="stats"></div></section>
+<div class="match"><p><strong id="prompt"></strong><small id="terms"></small></p><div id="matchLink"></div></div>
+<details><summary id="guide"></summary><p id="help"></p></details>
+<main>
+<aside><h2 id="category"></h2><nav id="categories"></nav>
+<div class="refine">
+<h2 id="filters"></h2><select id="access"></select>
+<label><input id="bookmarks" type="checkbox"><span id="onlyLabel"></span></label>
+</div></aside>
+<section><div class="toolbar"><input id="query" type="search" autocomplete="off"><button id="clear" type="button"></button></div>
+<p id="status" role="status"></p>
+<div id="results"></div></section>
+</main>
+<footer><nav id="tools"></nav><p id="footer"></p></footer>
+</div>
+<script id="source" type="application/json">__DIRECTORIES__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const {rows,sections,access}=JSON.parse(el('source').textContent);
+const chosen=new Set();
+let zh=true, section='';
+const text=(en,cn)=>zh?cn:en;
+const make=(tag,copy='',cls='')=>{const a=document.createElement(tag);a.textContent=copy;a.className=cls;return a};
+function external(url,label,cls=''){
+  const a=make('a',label+' ↗',cls);
+  a.href=url;a.rel='noopener noreferrer';a.target='_blank';return a;
+}
+function resource(path,position,label){
+  const url=new URL(path,'https://backlinktool.net');
+  if(zh)url.pathname='/zh'+(url.pathname==='/'?'':url.pathname);
+  url.search=new URLSearchParams({
+    utm_source:'github',utm_medium:'referral',utm_campaign:'free_backlink_sites',
+    utm_content:'preview_'+position+text('_en','_zh')
+  });
+  return external(url.href,label);
+}
+function localize(){
+  document.documentElement.lang=text('en','zh-CN');
+  const labels={
+    lang:['简体中文','English'],category:['Collections','按用途浏览'],filters:['Filters','筛选条件'],
+    headline:['Free Backlink Sites for Startups','免费外链网站清单'],
+    prompt:['Which sites fit your product?','想按产品匹配目录？'],
+    terms:['Enter a homepage on BacklinkTool. Free, no sign-up.','在 BacklinkTool 输入首页，无需注册。'],
+    intro:['Check the free option, account requirements and eligibility. Select sites to build your own list.',
+    '对照免费条件、账号要求和适用范围，勾选适合你的站点。点击站名可打开投稿页。'],
+    guide:['How to check the free option and export a list','如何核对免费条件和导出清单'],
+    help:['Each quote comes from the submission page. A challenge marker may require a human. Check current terms before sending. Select sites to export your picks across all filters. With no selection, export saves the current results. Reloading clears your selection.',
+    '引号内为投稿页的免费选项原文。验证组件仅作提示，请在提交前复核最新条件。勾选后导出全部已选条目，未勾选则导出当前筛选结果。刷新页面会清空选择。'],
+    onlyLabel:['Selected only','只看已选'],clear:['Reset filters','清除筛选'],
+    footer:['Curated by BacklinkTool. This offline view makes no network requests and never submits. External links open separately.',
+    '由 BacklinkTool 整理。此页面离线运行，不会自动联网或投稿。点击外部链接将在新标签中打开。']
+  };
+  for(const [id,copy] of Object.entries(labels))el(id).textContent=text(...copy);
+  document.title=el('headline').textContent+' · BacklinkTool';
+  el('matchLink').replaceChildren(resource('/','top',text('Find matches','免费匹配')));
+  el('tools').setAttribute('aria-label',text('BacklinkTool resources','BacklinkTool 在线工具'));
+  el('tools').replaceChildren(
+    resource('/backlink-checker','checker',text('Check a published link','检查已刊登的外链'))
+  );
+  el('date').textContent=text('Field notes','目录核验记录')+'   /   '+rows.map(r=>r.checked).sort().at(-1);
+  el('query').placeholder=text('Search sites or tags…','搜索站名、用途或标签…');
+  el('query').setAttribute('aria-label',el('query').placeholder);
+  const value=el('access').value;
+  el('access').replaceChildren();
+  for(const [key,copy] of Object.entries({'':['Any access','全部登录条件'],...access})){
+    const option=make('option',text(...copy));option.value=key;el('access').append(option)
+  }
+  el('access').value=value;el('access').setAttribute('aria-label',text('Access','登录条件'));
+  el('stats').replaceChildren();
+  for(const [label,n] of [[text('Routes','投稿入口'),rows.length],[text('Categories','分类'),Object.keys(sections).length],[text('No account','明确免注册'),rows.filter(r=>r.access==='open').length]]){
+    const d=make('div');d.append(make('b',String(n)),make('small',label));el('stats').append(d)
+  }
+  el('categories').replaceChildren();
+  for(const [key,copy] of Object.entries({'':['All routes','全部入口'],...sections})){
+    const b=make('button',text(...copy));b.dataset.key=key;
+    b.append(make('span',String(rows.filter(r=>!key||r.section===key).length)));
+    b.onclick=()=>{section=key;render()};el('categories').append(b)
+  }
+  render()
+}
+function filtered(){
+  const terms=el('query').value.toLowerCase().trim().split(/\s+/);
+  const mode=el('access').value;
+  return rows.filter(r=>(!section||section===r.section)&&(!mode||mode===r.access)&&
+    (!el('bookmarks').checked||chosen.has(r))&&terms.every(t=>
+      [r.name,r.submit_url,r.note_en,r.note_zh,r.fit,r.free_evidence,...sections[r.section]].join(' ').toLowerCase().includes(t)))
+}
+function count(n){
+  el('status').textContent=text(n+' shown   ·   '+chosen.size+' selected across all filters',
+  '显示 '+n+' 条   ·   共选中 '+chosen.size+' 条（含其他分类）');
+  el('save').disabled=!(chosen.size||n);
+  el('save').textContent=(chosen.size?text('Save picks','导出已选'):text('Save CSV','导出 CSV'))+' ('+(chosen.size||n)+')'
+}
+function render(){
+  for(const b of el('categories').children)b.setAttribute('aria-pressed',String(b.dataset.key===section));
+  const list=filtered();count(list.length);
+  const results=el('results');results.replaceChildren();
+  if(!list.length)results.append(make('p',text('No matches. Try resetting the filters.','没有匹配项，试试清除筛选。'),'empty'));
+  for(const r of list){
+    const row=make('article'), b=make('input'), label=make('label');
+    row.dataset.selected=String(chosen.has(r));b.type='checkbox';b.checked=chosen.has(r);b.setAttribute('aria-label',text('Select ','选择 ')+r.name);
+    b.onchange=()=>{if(b.checked)chosen.add(r);else chosen.delete(r);row.dataset.selected=String(b.checked);
+      if(el('bookmarks').checked)render();else count(list.length)};
+    label.append(b);
+    const title=make('div'),body=make('div'),reviewed=make('div','','reviewed');
+    title.append(external(r.submit_url,r.name,'title'),make('small',new URL(r.submit_url).hostname.replace(/^www\./,'')),make('span',text(...access[r.access]),'tag'));
+    if(r.challenge==='seen')title.append(make('span',text('Challenge marker','验证组件'),'tag check'));
+    body.append(make('p',text(r.note_en,r.note_zh)),make('p','“'+r.free_evidence+'”','quote'));
+    const date=make('time',r.checked);date.dateTime=r.checked;
+    reviewed.append(make('small',text('Checked','核验日')),date);
+    row.append(label,title,body,reviewed);results.append(row)
+  }
+}
+function exportData(){
+  const list=chosen.size?rows.filter(r=>chosen.has(r)):filtered();
+  const keys=Object.keys(rows[0]), cell=v=>'"'+v.replaceAll('"','""')+'"';
+  return '\ufeff'+[keys,...list.map(r=>keys.map(k=>r[k]))].map(row=>row.map(cell).join(',')).join('\r\n')+'\r\n'
+}
+el('save').onclick=()=>{
+  const a=make('a'), url=URL.createObjectURL(new Blob([exportData()],{type:'text/csv;charset=utf-8'}));
+  a.href=url;a.download='directory-picks.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)
+};
+el('query').oninput=render;
+for(const id of ['access','bookmarks'])el(id).onchange=render;
+el('lang').onclick=()=>{zh=!zh;localize()};
+el('clear').onclick=()=>{
+  el('query').value='';section='';el('access').value='';
+  el('bookmarks').checked=false;
+  render()
+};
+localize();
+</script>
+</body>
+</html>
