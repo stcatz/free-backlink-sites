@@ -1,6 +1,6 @@
 [← 首页](../README.zh-CN.md) · [English](software.md) · [核验方法](../docs/method.md)
 
-# 软件与 SaaS · 13
+# 软件与 SaaS · 14
 
 点击站名打开投稿页。引号内是免费选项的原文。「验证组件」表示页面上检测到相关标记。
 
@@ -19,3 +19,4 @@
 | [Tools Hub](https://tools-hub.sweetai.work/submit) | “Free submission $0” | 免注册 | 工具表单选择 Free。加急审核另行收费。 | 2026-12-17 |
 | [Reality Atlas](https://www.reality-atlas.com/get-listed) | “Free listings for all XR businesses” | 登录待核 | 仅 XR、VR 或 AR 企业，说明公司业务和交付内容。 | 2026-12-17 |
 | [WebIndex](https://webindex.app/submit) | “Free listings cost nothing” | 需登录 | 登录后填域名，选普通审核，跳过用徽章换链接的选项。 | 2026-12-17 |
+| [Altworthy](https://altworthy.com/submit) | “Being listed is free and stays free.” | 邮件验证 | 适合不归科技巨头所有的软件。先输入邮箱收到的验证码。Altworthy 会核实域名控制权、网站安全性和产品归属。 | 2027-01-01 |

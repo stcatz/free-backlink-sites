@@ -1,6 +1,6 @@
 [← Home](../README.md) · [简体中文](software.zh-CN.md) · [Method](../docs/method.md)
 
-# Software & SaaS · 13
+# Software & SaaS · 14
 
 Open a site to check the quoted free option. A challenge marker may require a human.
 
@@ -19,3 +19,4 @@ Open a site to check the quoted free option. A challenge marker may require a hu
 | [Tools Hub](https://tools-hub.sweetai.work/submit) | “Free submission $0” | No account | Choose Free in the form. Expedited review is a separate paid option. | 2026-12-17 |
 | [Reality Atlas](https://www.reality-atlas.com/get-listed) | “Free listings for all XR businesses” | Unconfirmed | Only for XR, VR or AR companies. Describe the business and the work it delivers. | 2026-12-17 |
 | [WebIndex](https://webindex.app/submit) | “Free listings cost nothing” | Sign in | Sign in and start with the domain. Choose regular review and skip the badge-for-link exchange. | 2026-12-17 |
+| [Altworthy](https://altworthy.com/submit) | “Being listed is free and stays free.” | Email check | For software independent of Big Tech. Enter the code sent by email. Altworthy checks domain control, site safety and ownership. | 2027-01-01 |
