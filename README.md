@@ -1,12 +1,12 @@
 # Free Backlink Sites for Startups
 
-**100 places to submit your product for free.** This backlink list includes direct submission links, the wording of each free offer, sign-in requirements and review dates. Check the fit and the cost before you fill out a form.
+**101 places to submit your product for free.** This backlink list includes direct submission links, the wording of each free offer, sign-in requirements and review dates. Check the fit and the cost before you fill out a form.
 
 [简体中文](README.zh-CN.md) · [Download CSV](data/directories.csv) · [Private tracker](templates/tracker.csv) · [Offline Agent Skill](docs/shortlist.md) · [How we check](docs/method.md)
 
 > **Which sites fit your product?** [Find matches with BacklinkTool](https://backlinktool.net/?utm_source=github&utm_medium=referral&utm_campaign=free_backlink_sites&utm_content=readme_top). Enter your homepage to get suggestions for free. No sign-up required. This step sends no submissions.
 
-**Checked 17 December 2026** · 100 free submission routes · 6 categories · 12 explicitly allow submission without an account
+**Checked 17 December 2026 to 1 January 2027** · 101 free submission routes · 6 categories · 12 explicitly allow submission without an account
 
 ## Where should I submit my product?
 
@@ -28,13 +28,13 @@ Looking for free backlinks for SaaS? Start with the software collection for an e
 | Collection | Routes | No account required | What’s inside |
 | --- | ---: | ---: | --- |
 | [Startup launches](lists/launch.md) | 27 | 3 | Launch calendars, maker profiles and startup showcases |
-| [Software & SaaS](lists/software.md) | 13 | 3 | Business software, app directories, Mac, PWA and XR |
+| [Software & SaaS](lists/software.md) | 14 | 3 | Business software, app directories, Mac, PWA and XR |
 | [Web & business](lists/web.md) | 9 | 3 | General websites, single-task tools and local businesses |
 | [AI tools & services](lists/ai.md) | 24 | 1 | AI apps, agent tools, vertical products and agencies |
 | [Developers & open source](lists/dev.md) | 17 | 0 | GitHub projects, developer tools, skills, APIs and MCP servers |
 | [Games & design](lists/creative.md) | 10 | 2 | Individual games, portfolios and design galleries |
 
-**Filter these 100 sites offline.** Download the repository ZIP, extract it and open [index.html](index.html) locally. Search in either language, filter for sites that explicitly allow submissions without an account and export your picks as CSV. GitHub’s file viewer shows the source.
+**Filter these 101 sites offline.** Download the repository ZIP, extract it and open [index.html](index.html) locally. Search in either language, filter for sites that explicitly allow submissions without an account and export your picks as CSV. GitHub’s file viewer shows the source.
 
 The no-account column counts only sites that explicitly allow submissions without an account. Check unclear requirements before you start. Free review can involve a queue and does not guarantee publication or search indexing.
 

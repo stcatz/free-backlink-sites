@@ -1,12 +1,12 @@
 # 免费外链网站清单 · 适合独立开发者和创业团队
 
-**100 个可以免费提交产品的入口。** 每条都列出投稿地址、免费选项原文、账号要求和核验日期。先看产品类型和投稿限制，再决定把时间花在哪几家。
+**101 个可以免费提交产品的入口。** 每条都列出投稿地址、免费选项原文、账号要求和核验日期。先看产品类型和投稿限制，再决定把时间花在哪几家。
 
 [English](README.md) · [完整 CSV](data/directories.csv) · [投稿台账模板](templates/tracker.csv) · [离线 Agent Skill](docs/shortlist.md) · [核验方法](docs/method.md)
 
 > **不知道先投哪几家？** [用 BacklinkTool 免费匹配目录](https://backlinktool.net/zh?utm_source=github&utm_medium=referral&utm_campaign=free_backlink_sites&utm_content=readme_top_zh)。输入产品首页就能查看建议，无需注册，这一步不会替你投稿。
 
-**2026 年 12 月 17 日核验** · 100 个免费投稿入口 · 6 个分类 · 12 个明确免注册
+**2026 年 12 月 17 日至 2027 年 1 月 1 日核验** · 101 个免费投稿入口 · 6 个分类 · 12 个明确免注册
 
 ## 第一次投稿，从哪儿开始？
 
@@ -28,13 +28,13 @@
 | 分类 | 入口 | 明确免注册 | 适用范围 |
 | --- | ---: | ---: | --- |
 | [新品发布与创始人](lists/launch.zh-CN.md) | 27 | 3 | 发布日历、创始人档案、创业项目展示 |
-| [软件与 SaaS](lists/software.zh-CN.md) | 13 | 3 | 企业软件、应用、Mac、PWA、XR |
+| [软件与 SaaS](lists/software.zh-CN.md) | 14 | 3 | 企业软件、应用、Mac、PWA、XR |
 | [网站与企业](lists/web.zh-CN.md) | 9 | 3 | 普通网站、单一用途工具、本地企业 |
 | [AI 工具与服务](lists/ai.zh-CN.md) | 24 | 1 | AI 应用、智能体、行业工具、服务商 |
 | [开发者与开源](lists/dev.zh-CN.md) | 17 | 0 | GitHub 项目、开发工具、技能、API、MCP 服务器 |
 | [游戏与设计](lists/creative.zh-CN.md) | 10 | 2 | 单款游戏、作品集、设计画廊 |
 
-**想离线筛选这 100 个入口？** 下载仓库 ZIP 并解压，双击 [index.html](index.html)。可以中英双语搜索、筛选明确免注册的入口，勾选后导出 CSV。在 GitHub 直接点 HTML 文件会看到源码。
+**想离线筛选这 101 个入口？** 下载仓库 ZIP 并解压，双击 [index.html](index.html)。可以中英双语搜索、筛选明确免注册的入口，勾选后导出 CSV。在 GitHub 直接点 HTML 文件会看到源码。
 
 免注册一栏只统计明确写明无需账号的入口。未注明登录条件的站点仍需复核。免费提交可能需要排队，不能保证刊登或被搜索引擎收录。
 
